@@ -1,6 +1,6 @@
 # 🦝 Vision
 
-Build a simple chat room application to strengthen my web development capabilities.
+Build a simple chat room application with industry practices to strengthen my overall web development capabilities.
 
 # 🦁 Outcomes
 
