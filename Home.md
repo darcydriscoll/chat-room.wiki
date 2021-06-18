@@ -1,3 +1,5 @@
+![](https://github.com/snarlinger/chat-room/blob/main/wiki/logo.gif)
+
 # 🦝 Vision
 
 Build a simple chat room application with industry practices to strengthen my overall web development capabilities.
