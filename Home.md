@@ -21,3 +21,13 @@ Build a simple chat room application with industry practices to strengthen my ov
 
 1. Implemented customisation features for chat room application.
 1. Maintained code documentation for server-side scripting (and maybe database queries?).
+
+# 🐶 Quick links
+
+## 🦴 Agile documentation
+
+[🍐 User story map](https://miro.com/app/board/o9J_l-DFRFo=/)
+
+[🍉 Decision log](https://github.com/snarlinger/chat-room/wiki/Decision-Log)
+
+[🥑 Kanban board](https://github.com/snarlinger/chat-room/projects/1)
