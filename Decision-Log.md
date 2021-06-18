@@ -1,3 +1,9 @@
+# Motivation
+
+This table tracks the key decisions I have made over the course of this project. The problem is stated, then potential solutions to the problem are justified. I choose one solution. Finally, at 1-week intervals, I reflect on each decision (where relevant).
+
+# Decision log
+
 Decision | Motivation | Pros/cons | Solution | Reflection
 --- | --- | --- | --- | --- |
 _18/06/2021_<br/><br/>Which front-end JavaScript framework? | Most web development teams in industry use some kind of JavaScript framework. | Vue is very accessible, and I am new to JavaScript frameworks. It has plenty of clear documentation. I am comfortable with Vue due to my work in TechLauncher, but there is still a lot I have to learn about the framework.<br/><br/>React.js is very popular. Its popularity means that it also has good documentation. Xero uses React.js to build their application. I am not as comfortable with React.js as I am with Vue; this means that I will need to prioritise learning React.js over building my application. | I have chosen Vue.<br/><br/>The goal of this project is more holistic than learning any single technology. The experience of learning more of Vue will be translatable to other frameworks, such as React.js. |
