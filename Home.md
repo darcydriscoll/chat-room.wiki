@@ -2,7 +2,7 @@
 
 # 🦝 Vision
 
-Build a simple chat room application with industry practices to strengthen my web development capabilities.
+Build a simple chat room application with industry practices to strengthen my web development capabilities. Focus on the big picture (i.e. don't prioritise learning any single technology).
 
 # 🦁 Outcomes
 
