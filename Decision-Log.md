@@ -27,3 +27,8 @@ _18/06/2021_<br/><br/>How long should my iterations be? | Iterations are a core 
 Decision | Motivation | Pros/cons | Solution | Reflection
 --- | --- | --- | --- | --- |
 _14/02/2022_<br/><br/>Should I make a single-page application (SPA) or multiple-page application (MPA)? | An SPA is a site that dynamically and selectively rewrites the body of an HTML document with data from a server. An MPA is a site that replaces the HTML document entirely with data from a server. The answer to this question affects aesthetics and efficiency. | An SPA has the potential to be more aesthetically pleasing, as it circumvents the MPA's occasionally clumsy method of loading new server data. This method can be replaced with more appealing transitions. An SPA has potential performance benefits after the initial page load. I have never created an SPA -- it would be a good learning experience.<br><br>An MPA is easier to implement (it's the 'default'). It can be faster than an SPA with poor caching. An SPA can be difficult to optimise for SEO and link preview if implemented in a certain way. | I'm going to make an SPA.<br><br>This project is mainly for learning. I've always wanted to make an SPA. The choice is pretty obvious. Given my unwillingness to dive too deep into any technology, I won't be solving the SEO, link preview, and caching issues in the MVP.
+
+## Sources
+
+* https://en.wikipedia.org/wiki/Single-page_application
+* https://stackoverflow.blog/2021/12/28/what-i-wish-i-had-known-about-single-page-applications/
