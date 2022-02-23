@@ -8,18 +8,18 @@ A publicly-recorded place to reflect after each sprint.
 
 ## Template
 
-### Things that went well
+**Things that went well**
 
 * 
 
-### Things that could be improved
+**Things that could be improved**
 
 * 
 
-### Other notes
+**Other notes**
 
 * 
 
-### Actions
+**Actions**
 
 * [Action](https://github.com/users/darcydriscoll/projects/1/views/5)
