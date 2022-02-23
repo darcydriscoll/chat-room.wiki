@@ -21,8 +21,9 @@ A publicly-recorded place to reflect after each sprint.
 * I've left the body of all issues in the Issues board blank. This might bite me in the ass later. "What is this issue referring to again...?"
 * I might want to structure my problem solving process a bit better. I want to really cement the fact that my process is something like: 1) describe what I know, 2) screw around for a bit, ask questions, research, 3) structure a solid plan of attack.
 * The 2-week limit for sprints seems a bit arbitrary. I'm not planning on tracking my velocity (I don't need any time estimations).
-* I have no mechanism to remind me to reflect on the decision log.
+* I have no mechanism to remind me to reflect on the decision log each week as promised.
 * My editor (Atom) doesn't do any linting on php, vue, js files.
+* This document and the decision log are a bit unreadable. Lots of text, nothing to break it up visually.
 
 **Other notes**
 
@@ -30,7 +31,12 @@ A publicly-recorded place to reflect after each sprint.
 
 **Actions**
 
-* [Action](https://github.com/users/darcydriscoll/projects/1/views/5)
+* [Write a template in the Issues board that enforces readability, comprehension over a long period.](https://github.com/darcydriscoll/chat-room/issues/20) Make myself abide by this template.
+* [Write a readable, comprehensive, comprehensible template in the user stories board for both user stories and user story tasks.](https://github.com/darcydriscoll/chat-room/issues/21)
+* [No more 2-week limit for sprints. Reflect in decision log.](https://github.com/darcydriscoll/chat-room/issues/22)
+* No need to reflect on the decision log each week. Reflecting each sprint seems like an equally good interval. [Add to the sprint retrospective template -- a checklist of things to do, one of them being 'reflect on decision log'.](https://github.com/darcydriscoll/chat-room/issues/23)
+* [Investigate php, vue, js linting in Atom. Download any necessary plugins to make it happen.](https://github.com/darcydriscoll/chat-room/issues/24)
+* [Add emojis to sprint retrospective and decision log! Make it pretty but not annoying to maintain.](https://github.com/darcydriscoll/chat-room/issues/25)
 
 ## Template
 
