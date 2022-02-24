@@ -55,3 +55,7 @@ A publicly-recorded place to reflect after each sprint.
 **Actions**
 
 * [Action](https://github.com/users/darcydriscoll/projects/1/views/5)
+
+**To-do**
+
+- Reflect on decision log
