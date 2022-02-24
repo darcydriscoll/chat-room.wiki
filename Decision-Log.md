@@ -33,7 +33,7 @@ _**Sources**_
 * https://en.wikipedia.org/wiki/Single-page_application
 * https://stackoverflow.blog/2021/12/28/what-i-wish-i-had-known-about-single-page-applications/
 
-## 🔆 Decision template
+## 🔆 Template
 
 Problem | Motivation | Pros/cons | Decision | Reflection
 --- | --- | --- | --- | --- |
