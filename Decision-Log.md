@@ -1,6 +1,6 @@
 # Motivation
 
-This table tracks the key decisions I have made over the course of this project. The problem is stated, then potential solutions to the problem are justified. I choose one solution. Finally, at 1-week intervals, I reflect on each decision (where relevant).
+This table tracks the key decisions I have made over the course of this project. The problem is stated, then potential solutions to the problem are justified. I choose one solution. Finally, during sprint retrospectives, I reflect on each decision (where relevant).
 
 # Decision log
 
