@@ -1,12 +1,12 @@
-# Motivation
+# 🍝 Motivation
 
 A publicly-recorded place to reflect after each sprint.
 
-# Retrospectives
+# 🍡 Retrospectives
 
-## 23/02/2022
+## 🍪 23/02/2022
 
-**Things that went well**
+**🌮 Things that went well**
 
 * I caught myself up on the project pretty easily. Thanks to my good commenting, file naming, diagrams. And memory.
 * I started writing progress updates in the task comments. This worked really well. It was easy to remember what I was doing after a day of not working on the project.
@@ -16,7 +16,7 @@ A publicly-recorded place to reflect after each sprint.
 * I've been taking regular breaks!
 * I'm very happy with what I've accomplished so far :)
 
-**Things that could be improved**
+**🍕 Things that could be improved**
 
 * I've left the body of all issues in the Issues board blank. This might bite me in the ass later. "What is this issue referring to again...?"
 * I might want to structure my problem solving process a bit better. I want to really cement the fact that my process is something like: 1) describe what I know, 2) screw around for a bit, ask questions, research, 3) structure a solid plan of attack.
@@ -25,11 +25,11 @@ A publicly-recorded place to reflect after each sprint.
 * My editor (Atom) doesn't do any linting on php, vue, js files.
 * This document and the decision log are a bit unreadable. Lots of text, nothing to break it up visually.
 
-**Other notes**
+**🍔 Other notes**
 
 * I made my Git Bash terminal look really pretty! Woo!
 
-**Actions**
+**🍟 Actions**
 
 * [Write a template in the Issues board that enforces readability, comprehension over a long period.](https://github.com/darcydriscoll/chat-room/issues/20) Make myself abide by this template.
 * [Write a readable, comprehensive, comprehensible template in the user stories board for both user stories and user story tasks.](https://github.com/darcydriscoll/chat-room/issues/21)
@@ -38,24 +38,24 @@ A publicly-recorded place to reflect after each sprint.
 * [Investigate php, vue, js linting in Atom. Download any necessary plugins to make it happen.](https://github.com/darcydriscoll/chat-room/issues/24)
 * [Add emojis to sprint retrospective and decision log! Make it pretty but not annoying to maintain.](https://github.com/darcydriscoll/chat-room/issues/25)
 
-## Template
+## 🍪 Template
 
-**Things that went well**
-
-* 
-
-**Things that could be improved**
+**🌮 Things that went well**
 
 * 
 
-**Other notes**
+**🍕 Things that could be improved**
 
 * 
 
-**Actions**
+**🍔 Other notes**
+
+* 
+
+**🍟 Actions**
 
 * [Action](https://github.com/users/darcydriscoll/projects/1/views/5)
 
-**To-do**
+**🥞 To-do**
 
 - Reflect on decision log
