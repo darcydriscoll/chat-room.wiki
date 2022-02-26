@@ -1,6 +1,6 @@
 # 🍝 Motivation
 
-A publicly-recorded place to reflect after each sprint.
+A publicly-recorded place to reflect after each iteration.
 
 # 🍡 Retrospectives
 
