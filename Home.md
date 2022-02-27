@@ -32,6 +32,6 @@ Build a simple chat room application with industry practices to strengthen my we
 
 [🍉 Decision log](https://github.com/snarlinger/chat-room/wiki/Decision-Log)
 
-[🥑 Kanban board](https://github.com/snarlinger/chat-room/projects/1)
+[🥑 User stories board](https://github.com/snarlinger/chat-room/projects/1)
 
 [🍅 Issues board](https://github.com/users/darcydriscoll/projects/1/views/5)
