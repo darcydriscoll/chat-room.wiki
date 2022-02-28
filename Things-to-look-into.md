@@ -1,3 +1,9 @@
+# 🔑 Motivation
+
+When I initially started working on this project in mid-2021, I wrote a list of subjects in README.md that I was interested in exploring through the project. I've moved this list out of README.md to satisfy [#37](https://github.com/darcydriscoll/chat-room/issues/37).
+
+# ✨ Things to look into
+
 1. Vue local automated unit testing using [Testing Library](https://testing-library.com/docs/)
 1. MySQL local automated unit testing using [The MySQL Test Framework](https://dev.mysql.com/doc/dev/mysql-server/latest/PAGE_MYSQL_TEST_RUN.html)
 1. PHP local automated unit testing
