@@ -90,5 +90,5 @@ A publicly-recorded place to reflect after each iteration.
 
 **🥞 To-do**
 
-- [ ] Reflect on decision log
-- [ ] Flesh out unwritten issues
+- [x] Reflect on decision log
+- [x] Flesh out unwritten issues
