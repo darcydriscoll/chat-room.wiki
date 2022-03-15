@@ -59,10 +59,10 @@ A publicly-recorded place to reflect after each iteration.
 
 **🍟 Actions**
 
-- [ ] When I'm working on something and encounter something that I want to turn into an issue, I don't want to have to focus-switch away into fleshing out that issue. Instead, I'll add a 'flesh out issues' item to the to-do section of iteration retrospectives.
-- [ ] I'll add emojis to the headings in the 'Wireframes and diagrams' document.
-- [ ] I'll also add the other diagrams to that document -- they're missing right now.
-- [ ] I'll aim to be more mindful, but I'll also give myself some room. I only recently lowered the dosage of my meds so it's natural I'd trip up a bit.
+- [x] When I'm working on something and encounter something that I want to turn into an issue, I don't want to have to focus-switch away into fleshing out that issue. Instead, I'll add a 'flesh out issues' item to the to-do section of iteration retrospectives.
+- [x] I'll add emojis to the headings in the 'Wireframes and diagrams' document.
+- [x] I'll also add the other diagrams to that document -- they're missing right now.
+- [x] I'll aim to be more mindful, but I'll also give myself some room. I only recently lowered the dosage of my meds so it's natural I'd trip up a bit.
 * I don't want to spend too much time researching automated testing in the MVP. So, I'll make two issues. One for [beefing up my manual testing process](https://github.com/darcydriscoll/chat-room/issues/50) (for the rest of the MVP). And another for [researching automated testing](https://github.com/darcydriscoll/chat-room/issues/51) (after the MVP).
 
 **🥞 To-do**
