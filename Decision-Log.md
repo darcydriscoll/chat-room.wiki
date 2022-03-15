@@ -33,6 +33,12 @@ _**Sources**_
 * https://en.wikipedia.org/wiki/Single-page_application
 * https://stackoverflow.blog/2021/12/28/what-i-wish-i-had-known-about-single-page-applications/
 
+## 🔆 Automated unit testing in the MVP or no?
+
+Problem | Motivation | Pros/cons | Decision | Reflection
+--- | --- | --- | --- | --- |
+_15/03/2022_<br/><br/>Should I make more automated unit tests? | The testing techniques I use informs code quality and robustness. It also informs development efficiency and robustness. | Automated unit testing is a positive step towards code quality, robustness, and development efficiency. However, it also blocks the development of the  | |
+
 ## 🔆 Template
 
 Problem | Motivation | Pros/cons | Decision | Reflection
