@@ -37,7 +37,7 @@ _**Sources**_
 
 Problem | Motivation | Pros/cons | Decision | Reflection
 --- | --- | --- | --- | --- |
-_15/03/2022_<br/><br/>Should I make more automated unit tests? | The testing techniques I use informs code quality and robustness. It also informs development efficiency and robustness. | Automated unit testing is a positive step towards code quality, robustness, and development efficiency. However, it also blocks the development of the  | |
+_15/03/2022_<br/><br/>Should I make more automated unit tests? | The testing techniques I use informs code quality and robustness. It also informs development efficiency and robustness. | Automated unit testing is a positive step towards code quality, robustness, and development efficiency. However, because I'm not very experienced with testing Vue applications, it significantly blocks the development of the rest of the project.<br><br>Lower code quality and robustness. Potentially lower development efficiency. However, I get to spend more time on the rest of the project. | I have decided to not make more automated unit tests.<br><br>Although automated unit testing is ideal and is something I want to learn about, I believe that because it such a blocker, it should be out of scope for the project. I am very interested in exploring automated unit testing with JS frameworks though. This could be something I explore in a later release. |
 
 ## 🔆 Template
 
