@@ -64,7 +64,6 @@ A publicly-recorded place to reflect after each iteration.
 * I'll also add the other diagrams to that document -- they're missing right now.
 * I'll aim to be more mindful, but I'll also give myself some room. I only recently lowered the dosage of my meds so it's natural I'd trip up a bit.
 * I don't want to spend too much time researching automated testing in the MVP. So, I'll make two issues. One for [beefing up my manual testing process](https://github.com/darcydriscoll/chat-room/issues/50) (for the rest of the MVP). And another for [researching automated testing](https://github.com/darcydriscoll/chat-room/issues/51) (after the MVP).
-* [Action](https://github.com/users/darcydriscoll/projects/1/views/5)
 
 **🥞 To-do**
 
@@ -92,3 +91,4 @@ A publicly-recorded place to reflect after each iteration.
 **🥞 To-do**
 
 - Reflect on decision log
+- Flesh out unwritten issues
