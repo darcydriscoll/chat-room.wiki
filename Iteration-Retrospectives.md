@@ -42,23 +42,34 @@ A publicly-recorded place to reflect after each iteration.
 
 **🌮 Things that went well**
 
-* 
+* I've been sustaining a fairly mindful problem-solving process. Yay!
+* I created the 'Wireframes and diagrams' document in the wiki to track all of my wireframes. And diagrams. I think centralising these artefacts is a good idea.
+* I beefed up the app's accessibility. a11y is a super interesting field!
 
 **🍕 Things that could be improved**
 
-* 
+* I wrote some issues down in the Issues board, but I didn't immediately flesh them out. In doing so, I'm risking not being able to comprehend what I was working on when I get around to working on the issues.
+* The wireframes and diagrams document doesn't have emojis in the headings... Sad...
+* I could have been more mindful this iteration. There were several days where I could have taken more breaks, held better boundaries with myself.
+* After I merged my changes into main, I discovered a pretty bad bug that I hadn't fixed. I wish I caught this bug before I merged into main.
 
 **🍔 Other notes**
 
-* 
+* I just discovered [glitch.com](https://glitch.com/), which is a browser-based programming environment targeted at people who might not normally feel comfortable in tech. I think it's kind of awesome. Also, I'm obsessed with its landing page. I love slick landing pages for tech companies! For some reason I can't get enough of them.
 
 **🍟 Actions**
 
+* When I'm working on something and encounter something that I want to turn into an issue, I don't want to have to focus-switch away into fleshing out that issue. Instead, I'll add a 'flesh out issues' item to the to-do section of iteration retrospectives.
+* I'll add emojis to the headings in the 'Wireframes and diagrams' document.
+* I'll also add the other diagrams to that document -- they're missing right now.
+* I'll aim to be more mindful, but I'll also give myself some room. I only recently lowered the dosage of my meds so it's natural I'd trip up a bit.
+* I don't want to spend too much time researching automated testing in the MVP. So, I'll make two issues. One for [beefing up my manual testing process](https://github.com/darcydriscoll/chat-room/issues/50) (for the rest of the MVP). And another for [researching automated testing](https://github.com/darcydriscoll/chat-room/issues/51) (after the MVP).
 * [Action](https://github.com/users/darcydriscoll/projects/1/views/5)
 
 **🥞 To-do**
 
 - Reflect on decision log
+- Flesh out unwritten issues
 
 ## 🍪 Template
 
