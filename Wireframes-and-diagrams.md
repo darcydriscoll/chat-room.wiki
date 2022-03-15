@@ -10,4 +10,6 @@ A central place to keep wireframes and diagrams.
 
 ## 🏰 UI
 
+- [View primary room](https://github.com/darcydriscoll/chat-room/blob/d9b880a17c0113c30da77289af52d55b9e37fd65/wiki/28-viewprimaryroom-wireframe1.jpg)
+- [Sign in screen](https://github.com/darcydriscoll/chat-room/blob/main/wiki/5-signin-ip-wireframe1.jpg)
 - [View new message in primary room](https://github.com/darcydriscoll/chat-room/blob/cd52d0bc77be768b1a33c8bc92f7b65f450c3e37/wiki/3-newmessage-wireframe1.jpg)
